@@ -1,0 +1,216 @@
+{
+ "curve_date": "2026-09-24",
+ "par_yields_pct": {
+  "DGS1": 4.51,
+  "DGS2": 4.87,
+  "DGS3": 4.99,
+  "DGS5": 5.03,
+  "DGS7": 5.1,
+  "DGS10": 5.18,
+  "DGS20": 5.53,
+  "DGS30": 5.47
+ },
+ "zero5y_cc_pct": 4.979032966262467,
+ "K_atm": 0.05029296533322488,
+ "cap5": 0.03719955988366675,
+ "floor5": 0.037199559883666626,
+ "cap_minus_floor": 1.249000902703301e-16,
+ "swap_val_at_ATM": 0.0,
+ "parity_err_ATM": 1.249000902703301e-16,
+ "parity_err_K+100bp": 1.5959455978986625e-16,
+ "cap5_bp_of_notional": 371.9955988366675,
+ "strip_table": {
+  "cap_M": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "ATM_K": [
+   0.04485,
+   0.04894,
+   0.05006,
+   0.05015,
+   0.05029,
+   0.05061,
+   0.05093,
+   0.05118,
+   0.05143,
+   0.05169
+  ],
+  "flat_vol": [
+   0.24,
+   0.28,
+   0.31,
+   0.32,
+   0.315,
+   0.3,
+   0.29,
+   0.28,
+   0.27,
+   0.265
+  ],
+  "stripped_caplet_vol": [
+   0.24,
+   0.29566,
+   0.34232,
+   0.33906,
+   0.30133,
+   0.24769,
+   0.24658,
+   0.2277,
+   0.20871,
+   0.22928
+  ]
+ },
+ "strip_roundtrip_max_err": 7.147060721024445e-16,
+ "cap5_delta_sum_per_1bp_parallel_fwd": 2.347990129756878,
+ "cap5_vega_per_1volpt_bp_notional": 11.791863063702673,
+ "cap5_vega_fd_check": 11.791863035029436,
+ "cap5_DV01_bp_notional_per_1bp": 2.2094948924998232,
+ "floor5_DV01_bp_notional_per_1bp": -1.903326009293528,
+ "payer_swap_DV01_bp_notional_per_1bp": 4.112820901792519,
+ "sens_strike_cap_floor_bp": {
+  "K_atm-200bp": [
+   884.49,
+   52.19
+  ],
+  "K_atm-100bp": [
+   580.65,
+   164.5
+  ],
+  "K_atm-50bp": [
+   464.41,
+   256.33
+  ],
+  "K_atm+0bp": [
+   372.0,
+   372.0
+  ],
+  "K_atm+50bp": [
+   299.56,
+   507.64
+  ],
+  "K_atm+100bp": [
+   242.71,
+   658.86
+  ],
+  "K_atm+200bp": [
+   162.07,
+   994.37
+  ]
+ },
+ "sens_vol_cap_bp": {
+  "vol10%": 137.0,
+  "vol20%": 253.68,
+  "vol30%": 372.0,
+  "vol40%": 488.91,
+  "vol50%": 603.04
+ },
+ "swpt_fwd_swap_rate": 0.05193906134278131,
+ "swpt_annuity": 4.164084782903373,
+ "swpt_payer_ATM_bp": 215.146327342776,
+ "swpt_receiver_ATM_bp": 215.146327342776,
+ "swpt_parity_err_ATM": 0.0,
+ "swpt_parity_err_K+100bp": 0.0,
+ "swpt_payer_K+100_bp": 83.37932619487492,
+ "swpt_receiver_K+100_bp": 499.7878044852123,
+ "swpt_delta_payer_ATM": 0.5497382248301129,
+ "swpt_vega_1volpt_bp": 8.561124252112657,
+ "swpt_payer_DV01_bp_per_1bp": 2.220823663427931,
+ "swpt_ATM_normal_vol_bp": 129.51029948155912,
+ "caplet2y_F": 0.051527197495484955,
+ "caplet2y_normalvol_bp": 153.43001449531158,
+ "caplet2y_K0.5%_black_vs_normal_bp": [
+  104.96380212113078,
+  105.23121435527054,
+  0.8278740503862545
+ ],
+ "caplet2y_K1.0%_black_vs_normal_bp": [
+  92.87966450855849,
+  93.40341372713586,
+  0.6229773226890504
+ ],
+ "caplet2y_K2.0%_black_vs_normal_bp": [
+  71.84405147832047,
+  73.24019637419723,
+  0.47392891338749654
+ ],
+ "cap5_normalvol_range_bp": [
+  134.16827304479486,
+  161.1483906711189
+ ],
+ "cap5_maxabs_diff_black_vs_normal_bp": 53.13394298882386,
+ "scenarios_normalvol80bp": [
+  {
+   "par5y_pct": 5.03,
+   "min_fwd_pct": 4.485,
+   "strike": "ATM",
+   "K_pct": 5.029,
+   "bachelier_price_bp": 204.7,
+   "black_implied_flat_vol": 0.158
+  },
+  {
+   "par5y_pct": 5.03,
+   "min_fwd_pct": 4.485,
+   "strike": "K=0.25%",
+   "K_pct": 0.25,
+   "bachelier_price_bp": 1989.0,
+   "black_implied_flat_vol": 0.521
+  },
+  {
+   "par5y_pct": 1.53,
+   "min_fwd_pct": 1.009,
+   "strike": "ATM",
+   "K_pct": 1.555,
+   "bachelier_price_bp": 227.23,
+   "black_implied_flat_vol": 0.521
+  },
+  {
+   "par5y_pct": 1.53,
+   "min_fwd_pct": 1.009,
+   "strike": "K=0.25%",
+   "K_pct": 0.25,
+   "bachelier_price_bp": 639.08,
+   "black_implied_flat_vol": 1.36
+  },
+  {
+   "par5y_pct": 0.53,
+   "min_fwd_pct": 0.01,
+   "strike": "ATM",
+   "K_pct": 0.557,
+   "bachelier_price_bp": 234.29,
+   "black_implied_flat_vol": 2.062
+  },
+  {
+   "par5y_pct": 0.53,
+   "min_fwd_pct": 0.01,
+   "strike": "K=0.25%",
+   "K_pct": 0.25,
+   "bachelier_price_bp": 310.22,
+   "black_implied_flat_vol": null
+  },
+  {
+   "par5y_pct": -0.47,
+   "min_fwd_pct": -0.991,
+   "strike": "ATM",
+   "K_pct": -0.443,
+   "bachelier_price_bp": 241.64,
+   "black_implied_flat_vol": null
+  },
+  {
+   "par5y_pct": -0.47,
+   "min_fwd_pct": -0.991,
+   "strike": "K=0.25%",
+   "K_pct": 0.25,
+   "bachelier_price_bp": 117.94,
+   "black_implied_flat_vol": null
+  }
+ ]
+}
